@@ -8,6 +8,11 @@ A complete, runnable example that turns a small fictional historical archive int
 
 This repository uses the released [`docchrono` package](https://pypi.org/project/docchrono/) with no cloud AI service, API key, database, or model download.
 
+> **Version scope** — This example pins DocChrono 0.1.0, an alpha release.
+> The [reviewed contract walkthrough](https://github.com/docchrono/docchrono/tree/812a11a1af706e93a26dce20275fe2f4ee8f7107/examples/contract-review)
+> uses a [separate development checkout](https://github.com/docchrono/docchrono/pull/9).
+> [Browse the examples](https://github.com/docchrono#examples).
+
 ## What this teaches
 
 - Parse TXT, Markdown, RFC-822 email, and a machine-readable PDF together.
@@ -77,7 +82,10 @@ An event is not treated as a free-floating fact. `case.evidence(event)` returns 
 - the supporting quotation;
 - page number and PDF boxes when available.
 
-The demo verifies that every quotation exactly matches its immutable raw-document slice.
+The demo verifies that every quotation matches its stored text. The 0.1 rules derive
+`Email Sent` from the dispatch headers. Verify delivery independently and keep the
+transfer claim in the message body distinct from its header date. A shared name can
+connect different people. Review the mentions before identifying a person.
 
 The full saved case also retains raw extracted text and source paths. Treat it as sensitive if
 you adapt this example to real documents. `case.save_sanitized(...)` removes full document text
